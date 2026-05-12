@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+  url('https://images.unsplash.com/photo-1519638399535-1b036603ac77?q=80&w=1974&auto=format&fit=crop');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background: linear-gradient(to right, #141e30, #243b55);
+  color: white;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+header h1 {
+  font-size: 3rem;
+  color: #ffd369;
+  margin-bottom: 10px;
+}
+
+header p {
+  font-size: 1.1rem;
+}
+
+.container {
+  width: 90%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  padding-bottom: 40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.4s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-content h2 {
+  color: #ffd369;
+  margin-bottom: 10px;
+}
+
+.card-content h3 {
+  margin-bottom: 10px;
+  color: #ffb703;
+}
+
+.card-content ul {
+  padding-left: 20px;
+}
+
+.card-content li {
+  margin-bottom: 5px;
+}
+
+.drama-section {
+  width: 90%;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.drama-section h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  color: #ffd369;
+}
+
+.drama-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.drama-card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.4s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+}
+
+.drama-card:hover {
+  transform: scale(1.03);
+}
+
+.drama-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.drama-card h3 {
+  margin: 15px 0 10px;
+  color: #ffb703;
+}
+
+.drama-card p {
+  padding: 0 15px 20px;
+  font-size: 0.95rem;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.3);
+}
+
+@media(max-width:768px) {
+  header h1 {
+    font-size: 2rem;
+  }
+}
